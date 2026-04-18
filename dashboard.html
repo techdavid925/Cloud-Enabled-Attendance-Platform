@@ -1,0 +1,39 @@
+<h2 id="roleDisplay"></h2>
+
+<!-- Admin panel -->
+<div id="adminPanel" style="display:none;">
+    <h3>Admin Panel</h3>
+    <p>Full access: Manage users, settings, everything!</p>
+</div>
+
+<!-- User panel -->
+<div id="userPanel" style="display:none;">
+    <h3>User Panel</h3>
+    <p>Limited access: View and edit your own data.</p>
+</div>
+
+<!-- Guest panel -->
+<div id="guestPanel" style="display:none;">
+    <h3>Guest Panel</h3>
+    <p>Read-only access: Can only view data.</p>
+</div>
+
+<!-- Logout Button -->
+<button id="logoutBtn">Logout</button>
+
+<!-- ✅ Update Profile Form: Add this below the logout button -->
+<h2>Update Profile</h2>
+<form id="profileForm">
+  <input type="text" id="fullName" placeholder="Full Name">
+  <input type="email" id="email" placeholder="Email">
+  <button type="submit">Update Profile</button>
+</form>
+<p id="profileMsg"></p>
+
+<h2>Change Password</h2>
+<form id="passwordForm">
+  <input type="password" id="oldPassword" placeholder="Old Password" required>
+  <input type="password" id="newPassword" placeholder="New Password" required>
+  <button type="submit">Change Password</button>
+</form>
+<p id="passwordMsg"></p>
